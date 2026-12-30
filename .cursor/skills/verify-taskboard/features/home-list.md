@@ -1,6 +1,6 @@
 # Home and list tasks
 
-Home shows every saved task title and body excerpt so a user can scan the board and open a task.
+Home shows every saved task title and full body so a user can scan the board and open a task.
 
 ## Sub-features
 
